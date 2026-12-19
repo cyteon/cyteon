@@ -2,7 +2,7 @@
 
 #### 👀 What have i been working on recently?
 
-- [cyteon/accord](https://github.com/cyteon/accord) -  (1 week ago)
+- [cyteon/accord](https://github.com/cyteon/accord) -  (today)
 - [cyteon/skerry](https://github.com/cyteon/skerry) - An x86-64 operating system written from scratch in rust (1 week ago)
 - [hackclub/nest](https://github.com/hackclub/nest) - Free, powerful, and versatile compute infrastructure for all high school hackers! (1 month ago)
 - [cyteon/chip8](https://github.com/cyteon/chip8) - Chip-8 emulator in rust (2 months ago)
@@ -10,11 +10,11 @@
 
 #### 🌱 My latest projects
 
+- [cyteon/skerry](https://github.com/cyteon/skerry) - An x86-64 operating system written from scratch in rust
 - [cyteon/GrandTheftMinecraft](https://github.com/cyteon/GrandTheftMinecraft) - Minecraft in GTA 5 (yes its vibecoded)
 - [cyteon/aatc](https://github.com/cyteon/aatc) - advanced atc for msfs20
 - [cyteon/cleartext](https://github.com/cyteon/cleartext) - 
 - [cyteon/proxmox-mcp](https://github.com/cyteon/proxmox-mcp) - A MCP server for Proxmox VE
-- [cyteon/poopymarket](https://github.com/cyteon/poopymarket) - A simple prediction market using fake money and LMSR math
 
 #### 🔨 My recent Pull Requests
 
