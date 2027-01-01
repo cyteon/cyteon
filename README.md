@@ -21,5 +21,5 @@
 - [Block clients from setting verification_status and slack_id](https://github.com/hackclub/nest/pull/179) on [hackclub/nest](https://github.com/hackclub/nest) (2 months ago)
 - [Nest email updates](https://github.com/hackclub/dns/pull/3486) on [hackclub/dns](https://github.com/hackclub/dns) (4 months ago)
 - [Add 6 records: mx.user.hackclub.app, user.hackclub.app, v1-rsa-20260824._domainkey.user.hackclub.app +2 more](https://github.com/hackclub/dns/pull/3479) on [hackclub/dns](https://github.com/hackclub/dns) (4 months ago)
-- [v3.1.0](https://github.com/cyteon/discord_gleam/pull/32) on [cyteon/discord_gleam](https://github.com/cyteon/discord_gleam) (5 months ago)
+- [v3.1.0](https://github.com/cyteon/discord_gleam/pull/32) on [cyteon/discord_gleam](https://github.com/cyteon/discord_gleam) (6 months ago)
 - [V3](https://github.com/cyteon/discord_gleam/pull/31) on [cyteon/discord_gleam](https://github.com/cyteon/discord_gleam) (6 months ago)
